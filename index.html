@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Emoji Memory Match</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="welcome-screen">
+    <h1>🧠 Welcome to Emoji Memory Match</h1>
+    <button id="start-btn">▶️ Start</button>
+  </div>
+
+  <div id="setup-screen" class="hidden">
+    <h2>Enter Your Name</h2>
+    <input type="text" id="player-name" placeholder="Your name..." />
+
+    <h2>Choose Game Mode</h2>
+    <select id="game-mode">
+      <option value="computer">Play vs Computer</option>
+      <option value="friend">Play with a Friend</option>
+    </select>
+
+    <h2>Select Difficulty</h2>
+    <select id="difficulty">
+      <option value="easy">Easy (4 pairs)</option>
+      <option value="medium">Medium (8 pairs)</option>
+      <option value="hard">Hard (12 pairs)</option>
+    </select>
+
+    <button id="play-btn">🎮 Play Game</button>
+  </div>
+
+  <div id="game-screen" class="hidden">
+    <h2 id="greeting"></h2>
+    <div id="turn-indicator"></div>
+    <div id="game-board"></div>
+    <button id="play-again-btn" class="hidden">🔁 Play Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
